@@ -1,3 +1,6 @@
+Stop-Service -Name "C2DSvc","ClickToRunSvc" -Force -ErrorAction SilentlyContinue; Remove-Item "HKLM:\SOFTWARE\Policies\Microsoft\Office" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item "HKLM:\SOFTWARE\Microsoft\Office\ClickToRun" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item "HKCU:\Software\Microsoft\Office" -Recurse -Force -ErrorAction SilentlyContinue
+
+
 # 🛡️ FFT Anomaly Detection System - v17.0
 
 FFT is an advanced cybersecurity analysis tool that detects suspicious activity and DDoS attacks in network traffic using the **Fast Fourier Transform (FFT)**.
