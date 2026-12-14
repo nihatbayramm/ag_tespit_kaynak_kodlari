@@ -1,3 +1,8 @@
+
+MAT.7.6.1. Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme
+
+
+
 Stop-Service -Name "C2DSvc","ClickToRunSvc" -Force -ErrorAction SilentlyContinue; Remove-Item "HKLM:\SOFTWARE\Policies\Microsoft\Office" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item "HKLM:\SOFTWARE\Microsoft\Office\ClickToRun" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item "HKCU:\Software\Microsoft\Office" -Recurse -Force -ErrorAction SilentlyContinue
 
 
