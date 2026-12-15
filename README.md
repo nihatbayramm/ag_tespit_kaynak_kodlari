@@ -1,9 +1,7 @@
 
-MAT.7.6.1. Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme
+MAT.5.1.2. Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme
 
 
-
-Stop-Service -Name "C2DSvc","ClickToRunSvc" -Force -ErrorAction SilentlyContinue; Remove-Item "HKLM:\SOFTWARE\Policies\Microsoft\Office" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item "HKLM:\SOFTWARE\Microsoft\Office\ClickToRun" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item "HKCU:\Software\Microsoft\Office" -Recurse -Force -ErrorAction SilentlyContinue
 
 
 # 🛡️ FFT Anomaly Detection System - v17.0
