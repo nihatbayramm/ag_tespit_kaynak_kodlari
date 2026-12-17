@@ -1,7 +1,4 @@
-
-MAT.5.1.2. Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme
-
-
+https://share.gemini.google/wwycpsCXV0bK
 
 
 # 🛡️ FFT Anomaly Detection System - v17.0
